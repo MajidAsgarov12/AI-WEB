@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M Web Akademi</title>
+  <!-- CSS bağlantısı -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">M</div>
+    <ul>
+      <li tabindex="0">
+        <a href="#">Hakkımda</a>
+        <ul>
+          <li><a href="#about">Ben Kimim?</a></li>
+          <li><a href="#projects">Projeler</a></li>
+          <li><a href="#vision">Vizyon</a></li>
+        </ul>
+      </li>
+      <li tabindex="0">
+        <a href="#">Çalıştığımız Şirketler</a>
+        <ul>
+          <li><a href="#azercell">Azercell</a></li>
+          <li><a href="#pasha">Pasha Bank</a></li>
+          <li><a href="#socar">Socar</a></li>
+        </ul>
+      </li>
+      <li><a href="#contact" id="nav-contact">İletişim</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Frontend -->
+  <section>
+    <div class="hidden content">
+      <h2>Frontend Geliştirme</h2>
+      <p>Kullanıcı arayüzlerini modern teknolojilerle tasarlıyoruz. HTML, CSS, React ve daha fazlasıyla estetik ve hızlı web siteleri.</p>
+      <p>Duyarlı tasarım, performans optimizasyonu, erişilebilirlik iyileştirmeleri ve component bazlı yapı ile projelerinizi ölçeklendiriyoruz.</p>
+      <p>Ek Bilgi: Component mimarisi, state yönetimi (Redux/Context), SSR/SSG, performans profilleme, CSS-in-JS, test araçları (Jest, Testing Library).</p>
+    </div>
+    <div class="hidden content">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="Frontend">
+    </div>
+  </section>
+
+  <!-- Backend -->
+  <section>
+    <div class="hidden-right content">
+      <img src="https://cdn-icons-png.flaticon.com/512/2721/2721299.png" alt="Backend">
+    </div>
+    <div class="hidden-right content">
+      <h2>Backend Geliştirme</h2>
+      <p>Veri tabanları, API’ler ve güçlü sunucu mimarileriyle projeleri destekliyoruz. Python, C#, Node.js ile güvenli sistemler kuruyoruz.</p>
+      <p>Ölçeklenebilir mikroservisler, kimlik doğrulama, caching, queue tabanlı işleme ve kapsamlı test altyapısı sağlıyoruz.</p>
+      <p>Ek Bilgi: REST/GraphQL API tasarımı, performans izleme, containerization (Docker), CI/CD, izleme ve loglama.</p>
+    </div>
+  </section>
+
+  <!-- Diller kısmı: başlık ve kutu -->
+  <section>
+    <div style="text-align:center; margin-bottom:18px; font-size:2rem; font-weight:700; letter-spacing:1px;">
+      Kullandığımız Diller
+    </div>
+    <div class="languages" id="languages">
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"><div class="label">HTML5</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3"><div class="label">CSS3</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"><div class="label">JavaScript</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript"><div class="label">TypeScript</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"><div class="label">React</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"><div class="label">Node.js</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"><div class="label">Python</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"><div class="label">Java</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go"><div class="label">Go</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-plain.svg" alt="Rust"><div class="label">Rust</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP"><div class="label">PHP</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"><div class="label">MySQL</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="Postgres"><div class="label">Postgres</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB"><div class="label">MongoDB</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"><div class="label">Docker</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="K8s"><div class="label">Kubernetes</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aws/aws-original.svg" alt="AWS"><div class="label">AWS</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure"><div class="label">Azure</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"><div class="label">Git</div></div>
+      <div class="lang"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash"><div class="label">Bash</div></div>
+    </div>
+  </section>
+
+  <!-- Konum -->
+  <section>
+    <div class="map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3038.6397!2d49.8519!3d40.3777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x403063c19e205a15%3A0xe6db3d805d6e7a3f!2sBaku!5e0!3m2!1str!2saz!4v1616778511782"></iframe>
+      <div>
+        <h3>Şu anda aktif olarak çalıştığımız yer:</h3>
+        <p>Div Academy, Bakü</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- İletişim -->
+  <section id="contact">
+    <div class="contact">
+      <h2>İletişim</h2>
+      <input type="text" placeholder="Ad Soyad" class="contact-field">
+      <input type="email" placeholder="Email" class="contact-field">
+      <textarea placeholder="Motivasyon mesajınız..." class="contact-field"></textarea>
+      <button id="sendBtn">Gönder</button>
+    </div>
+  </section>
+
+  <!-- Footer (altında başka yazı yok, "oncesi" kaldırıldı) -->
+  <footer>
+    <p>Designed by Majidasgarov — <a href="mailto:maijdasgarov30@gmail.com">maijdasgarov30@gmail.com</a></p>
+    <p>&copy; 2025 Majidasgarov. Tüm hakları saklıdır.</p>
+  </footer>
+
+  <script>
+    // Scroll yönü tespiti (sayfa animasyonları için)
+    let lastScrollY = window.pageYOffset || 0;
+    let scrollDir = 'down';
+    window.addEventListener('scroll', () => {
+      const y = window.pageYOffset || 0;
+      scrollDir = (y > lastScrollY) ? 'down' : 'up';
+      lastScrollY = y;
+    }, {passive: true});
+
+    // Nav -> contact smooth (nav yüksekliğini hesaba katar)
+    const nav = document.querySelector('nav');
+    const navContact = document.getElementById('nav-contact');
+    const contactSection = document.getElementById('contact');
+
+    navContact.addEventListener('click', function(e) {
+      e.preventDefault();
+      const navHeight = nav.offsetHeight || 0;
+      const top = contactSection.getBoundingClientRect().top + window.pageYOffset - navHeight - 20;
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
+
+    // IntersectionObserver ile içerik animasyonları (frontend/backend)
+    const hiddenEls = document.querySelectorAll('.hidden');
+    const hiddenRightEls = document.querySelectorAll('.hidden-right');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          if (scrollDir === 'down') {
+            entry.target.classList.add('show');
+            entry.target.classList.remove('show-up');
+          } else {
+            entry.target.classList.add('show-up');
+            entry.target.classList.remove('show');
+          }
+        } else {
+          entry.target.classList.remove('show', 'show-up');
+        }
+      });
+    }, {threshold: 0.25});
+
+    hiddenEls.forEach(el => observer.observe(el));
+
+    const observerRight = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          if (scrollDir === 'down') {
+            entry.target.classList.add('show-right');
+            entry.target.classList.remove('show-right-up');
+          } else {
+            entry.target.classList.add('show-right-up');
+            entry.target.classList.remove('show-right');
+          }
+        } else {
+          entry.target.classList.remove('show-right', 'show-right-up');
+        }
+      });
+    }, {threshold: 0.25});
+
+    hiddenRightEls.forEach(el => observerRight.observe(el));
+
+    // Languages container: detect scroll direction and animate visible items
+    (function() {
+      const container = document.getElementById('languages');
+      if (!container) return;
+      let last = container.scrollLeft;
+      let ticking = false;
+
+      function handleScroll() {
+        const dir = (container.scrollLeft > last) ? 'right' : (container.scrollLeft < last) ? 'left' : null;
+        last = container.scrollLeft;
+        if (!dir) return;
+        const children = Array.from(container.querySelectorAll('.lang'));
+        const rect = container.getBoundingClientRect();
+        children.forEach(ch => {
+          const r = ch.getBoundingClientRect();
+          // visible threshold
+          const visible = (r.left < rect.right) && (r.right > rect.left);
+          if (visible) {
+            ch.classList.remove('from-left','from-right','in');
+            // set initial direction class
+            if (dir === 'right') {
+              ch.classList.add('from-left');
+            } else {
+              ch.classList.add('from-right');
+            }
+            // force reflow then add 'in' to animate
+            void ch.offsetWidth;
+            ch.classList.add('in');
+          } else {
+            ch.classList.remove('from-left','from-right','in');
+          }
+        });
+      }
+
+      container.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(() => {
+            handleScroll();
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }, {passive: true});
+
+      // initial animate visible items as if from-left
+      setTimeout(handleScroll, 100);
+    })();
+
+    // KALDIRIN veya YORUMA ALIN
+    document.querySelectorAll('nav ul li.has-sub > a').forEach(link => {
+      const li = link.parentElement;
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        li.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>
