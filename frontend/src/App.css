@@ -32,3 +32,42 @@
         transform: rotate(360deg);
     }
 }
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+/* Spotify green color for sliders */
+.slider-thumb {
+    background-color: #1db954 !important;
+}
+
+/* Hover effects */
+.group:hover .group-hover\:opacity-100 {
+    opacity: 1;
+}
+
+/* Smooth transitions for interactive elements */
+button, .hover\:bg-white\/10:hover {
+    transition: background-color 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+
+/* Ensure proper text selection color */
+::selection {
+    background-color: #1db954;
+    color: white;
+}
