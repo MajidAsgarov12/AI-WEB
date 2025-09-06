@@ -1,0 +1,395 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Spotify Clone
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Montserrat', sans-serif;
+    }
+    /* Scrollbar for playlist and main content */
+    .scrollbar-thin::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .scrollbar-thin::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .scrollbar-thin::-webkit-scrollbar-thumb {
+      background-color: rgba(255, 255, 255, 0.3);
+      border-radius: 3px;
+    }
+  </style>
+ </head>
+ <body class="bg-[#121212] text-white flex flex-col min-h-screen">
+  <!-- Main container -->
+  <div class="flex flex-1 overflow-hidden">
+   <!-- Sidebar -->
+   <aside class="w-64 bg-[#000000] flex flex-col p-6 space-y-8 overflow-y-auto scrollbar-thin">
+    <div class="mb-6">
+     <img alt="Spotify logo in green and white" class="w-28" height="40" src="https://storage.googleapis.com/a1aa/image/c10872fe-47eb-40dc-64b0-290598701e23.jpg" width="120"/>
+    </div>
+    <nav class="flex flex-col space-y-4 text-sm font-semibold">
+     <a class="flex items-center space-x-4 hover:text-[#1DB954] transition-colors" href="#">
+      <i class="fas fa-home text-lg">
+      </i>
+      <span>
+       Home
+      </span>
+     </a>
+     <a class="flex items-center space-x-4 hover:text-[#1DB954] transition-colors" href="#">
+      <i class="fas fa-search text-lg">
+      </i>
+      <span>
+       Search
+      </span>
+     </a>
+     <a class="flex items-center space-x-4 hover:text-[#1DB954] transition-colors" href="#">
+      <i class="fas fa-book-open text-lg">
+      </i>
+      <span>
+       Your Library
+      </span>
+     </a>
+    </nav>
+    <div class="border-t border-gray-800 pt-6 overflow-y-auto scrollbar-thin flex-1">
+     <h3 class="text-xs font-bold uppercase mb-4 tracking-widest text-gray-400">
+      Playlists
+     </h3>
+     <ul class="space-y-3 text-sm font-medium">
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        My Playlist #1
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Chill Vibes
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Top Hits 2024
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Workout Mix
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Indie Essentials
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Jazz Classics
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Party Time
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Focus Music
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Throwback
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Sleep Sounds
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Acoustic Hits
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Road Trip
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Summer 2024
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Mood Booster
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-[#1DB954] block truncate" href="#">
+        Relax &amp; Unwind
+       </a>
+      </li>
+     </ul>
+    </div>
+   </aside>
+   <!-- Main content -->
+   <main class="flex-1 flex flex-col overflow-hidden">
+    <!-- Top bar -->
+    <header class="flex items-center justify-between p-6 bg-[#181818]">
+     <div class="flex space-x-4">
+      <button aria-label="Go back" class="bg-[#282828] p-2 rounded-full hover:bg-[#1DB954] transition-colors">
+       <i class="fas fa-chevron-left text-white">
+       </i>
+      </button>
+      <button aria-label="Go forward" class="bg-[#282828] p-2 rounded-full hover:bg-[#1DB954] transition-colors">
+       <i class="fas fa-chevron-right text-white">
+       </i>
+      </button>
+     </div>
+     <div class="flex items-center space-x-4">
+      <button aria-label="Upgrade to Premium" class="text-sm font-semibold text-[#1DB954] hover:underline">
+       Upgrade
+      </button>
+      <button aria-label="User profile" class="flex items-center space-x-2 bg-[#282828] rounded-full px-3 py-1 hover:bg-[#1DB954] transition-colors">
+       <img alt="User profile avatar with green background and white letter U" class="rounded-full" height="32" src="https://storage.googleapis.com/a1aa/image/5b0e3ae3-9d92-400e-1b84-76e0ff8c83bb.jpg" width="32"/>
+       <span class="text-sm font-semibold">
+        User
+       </span>
+       <i class="fas fa-chevron-down text-xs">
+       </i>
+      </button>
+     </div>
+    </header>
+    <!-- Featured section -->
+    <section class="p-6 overflow-y-auto scrollbar-thin flex-1">
+     <h2 class="text-3xl font-bold mb-6">
+      Good Afternoon
+     </h2>
+     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-12">
+      <div class="bg-[#181818] rounded-lg flex items-center space-x-4 p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Album cover with green background and white text Album 1" class="w-16 h-16 rounded" height="64" src="https://storage.googleapis.com/a1aa/image/c0b53bfa-141b-4cb9-45aa-7355c77d60de.jpg" width="64"/>
+       <div class="text-white font-semibold truncate">
+        Daily Mix 1
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg flex items-center space-x-4 p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Album cover with green background and white text Album 2" class="w-16 h-16 rounded" height="64" src="https://storage.googleapis.com/a1aa/image/fbf13f11-450e-443b-397e-652c8a3adde8.jpg" width="64"/>
+       <div class="text-white font-semibold truncate">
+        Daily Mix 2
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg flex items-center space-x-4 p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Album cover with green background and white text Album 3" class="w-16 h-16 rounded" height="64" src="https://storage.googleapis.com/a1aa/image/6afe752e-e5f7-4b89-cb11-e16c2c89903f.jpg" width="64"/>
+       <div class="text-white font-semibold truncate">
+        Daily Mix 3
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg flex items-center space-x-4 p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Album cover with green background and white text Album 4" class="w-16 h-16 rounded" height="64" src="https://storage.googleapis.com/a1aa/image/2aeca871-a714-44e9-440a-a15f254951d9.jpg" width="64"/>
+       <div class="text-white font-semibold truncate">
+        Daily Mix 4
+       </div>
+      </div>
+     </div>
+     <h2 class="text-3xl font-bold mb-6">
+      Made for You
+     </h2>
+     <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 mb-12">
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Discover Weekly playlist cover with green background and white text" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/26fe8f25-446f-4758-305e-596fdabf17f2.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Discover Weekly
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        Your weekly mixtape of fresh music
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Release Radar playlist cover with green background and white text" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/b225cddc-0445-44d9-c924-608344c8bf42.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Release Radar
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        New releases from artists you follow
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Daily Mix 5 playlist cover with green background and white text" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/c5a87b98-862d-49af-9f3d-7a0a7c8619fe.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Daily Mix 5
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        Your favorite tracks and artists
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Chill Hits playlist cover with green background and white text" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/a4fa9c73-cee3-45e0-d774-1d2ce4a35159.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Chill Hits
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        Kick back to the best new and recent chill tunes
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Top Hits playlist cover with green background and white text" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/8a9c49b0-8e43-40da-1101-a276b55e646c.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Top Hits
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        The biggest songs in the world right now
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Rap Caviar playlist cover with green background and white text" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/ebf00330-579a-42aa-5d4f-f29e80293d87.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Rap Caviar
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        The hottest tracks in hip-hop
+       </div>
+      </div>
+     </div>
+     <h2 class="text-3xl font-bold mb-6">
+      Recently Played
+     </h2>
+     <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 mb-12">
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Recently played song cover with green background and white text Song 1" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/9be3febd-2f6e-4a24-9b1c-f3c8898dc2ff.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Blinding Lights
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        The Weeknd
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Recently played song cover with green background and white text Song 2" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/8809b48d-23b7-412f-a4b1-d63e0cd49217.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Levitating
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        Dua Lipa
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Recently played song cover with green background and white text Song 3" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/98c0c0e1-15b5-44c8-abee-793393ca0547.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Watermelon Sugar
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        Harry Styles
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Recently played song cover with green background and white text Song 4" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/8c548960-e387-40a9-070a-9c264066d306.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Save Your Tears
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        The Weeknd
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Recently played song cover with green background and white text Song 5" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/680f2cb6-bad5-4d64-219e-1db41ae0627a.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Peaches
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        Justin Bieber
+       </div>
+      </div>
+      <div class="bg-[#181818] rounded-lg p-4 hover:bg-[#282828] cursor-pointer transition-colors">
+       <img alt="Recently played song cover with green background and white text Song 6" class="w-full rounded mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/eb665c27-11fa-4345-9f4d-171130da711d.jpg" width="200"/>
+       <div class="text-white font-semibold truncate">
+        Good 4 U
+       </div>
+       <div class="text-gray-400 text-xs mt-1 truncate">
+        Olivia Rodrigo
+       </div>
+      </div>
+     </div>
+    </section>
+   </main>
+  </div>
+  <!-- Player bar -->
+  <footer class="bg-[#181818] border-t border-gray-800 p-4 flex items-center justify-between">
+   <div class="flex items-center space-x-4 w-1/3 min-w-[180px]">
+    <img alt="Currently playing song album cover with green background and white text Song" class="w-14 h-14 rounded" height="56" src="https://storage.googleapis.com/a1aa/image/69173d52-c8e6-4e03-2d75-17c84ba39e47.jpg" width="56"/>
+    <div class="flex flex-col truncate">
+     <span class="text-white font-semibold truncate">
+      Blinding Lights
+     </span>
+     <span class="text-gray-400 text-xs truncate">
+      The Weeknd
+     </span>
+    </div>
+    <button aria-label="Like" class="text-gray-400 hover:text-[#1DB954]">
+     <i class="fas fa-heart">
+     </i>
+    </button>
+   </div>
+   <div class="flex flex-col items-center space-y-1 w-1/3 max-w-lg">
+    <div class="flex items-center space-x-6">
+     <button aria-label="Shuffle" class="text-gray-400 hover:text-[#1DB954]">
+      <i class="fas fa-random">
+      </i>
+     </button>
+     <button aria-label="Previous" class="text-gray-400 hover:text-white">
+      <i class="fas fa-step-backward fa-lg">
+      </i>
+     </button>
+     <button aria-label="Play/Pause" class="bg-white text-black rounded-full w-10 h-10 flex items-center justify-center hover:scale-110 transition-transform">
+      <i class="fas fa-play fa-lg">
+      </i>
+     </button>
+     <button aria-label="Next" class="text-gray-400 hover:text-white">
+      <i class="fas fa-step-forward fa-lg">
+      </i>
+     </button>
+     <button aria-label="Repeat" class="text-gray-400 hover:text-[#1DB954]">
+      <i class="fas fa-redo">
+      </i>
+     </button>
+    </div>
+    <div class="flex items-center space-x-2 text-xs text-gray-400 w-full">
+     <span>
+      1:15
+     </span>
+     <input aria-label="Song progress" class="w-full h-1 rounded-lg cursor-pointer accent-[#1DB954]" max="100" min="0" type="range" value="30"/>
+     <span>
+      3:45
+     </span>
+    </div>
+   </div>
+   <div class="flex items-center justify-end space-x-4 w-1/3 min-w-[180px]">
+    <button aria-label="Lyrics" class="text-gray-400 hover:text-white">
+     <i class="fas fa-align-left">
+     </i>
+    </button>
+    <button aria-label="Queue" class="text-gray-400 hover:text-white">
+     <i class="fas fa-list">
+     </i>
+    </button>
+    <button aria-label="Devices" class="text-gray-400 hover:text-white">
+     <i class="fas fa-desktop">
+     </i>
+    </button>
+    <div class="flex items-center space-x-2 w-24">
+     <i class="fas fa-volume-up text-gray-400">
+     </i>
+     <input aria-label="Volume control" class="w-full h-1 rounded-lg cursor-pointer accent-[#1DB954]" max="100" min="0" type="range" value="70"/>
+    </div>
+   </div>
+  </footer>
+ </body>
+</html>
